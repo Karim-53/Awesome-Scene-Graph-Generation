@@ -5,6 +5,8 @@
 
 # 📣 News
 
+- 🔥 We have released a new survey, [**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**](https://arxiv.org/pdf/2612.41457). It asks when an explicit scene graph is still worth building in the era of foundation models, covering scene graphs of **images, text, videos, 3D scenes, and 4D sequences**. Explore the atlas of works on the [project page](https://scene-graph.github.io/survey/). Comments and suggestions are welcome!
+
 - We have released a new [OmniSG](https://github.com/scene-graph/OmniSG) parser, providing a unified toolkit for **text, image, video, and 3D scene graph parsing**, together with a **Web UI demo** and **evaluation scripts**. Feel free to try it out — contributions and PRs are very welcome!
 
 - We're always happy to connect with people interested in these topics and explore potential collaborations whether for future workshops, research projects, or simply exchanging ideas. Feel free to reach out!
@@ -1524,6 +1526,8 @@ a scene and accommodate them with proper places.</details>
 
 
 ## Survey
++ [**Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions**](https://arxiv.org/pdf/2612.41457) [![Paper](https://img.shields.io/badge/arXiv26-b22222)]() [![Project_Page](https://img.shields.io/badge/Project_Page-00CED1)](https://scene-graph.github.io/survey/)
+
 + [**A Survey of Neurosymbolic Visual Reasoning with Scene Graphs and Common Sense Knowledge**](https://journals.sagepub.com/doi/10.3233/NAI-240719)
 
 + [**3-D Scene Graphs in Robotics: A Unified Representation Bridging Geometry, Semantics, and Action**](https://ieeexplore.ieee.org/document/11680567)
